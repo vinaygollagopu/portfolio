@@ -6,7 +6,7 @@ function About() {
       <h2>About Me</h2>
 
       <p>
-        I’m <strong>Praveen S Nagani</strong>, a motivated Engineering graduate
+        I’m <strong>GOLLAGOPU VINAY</strong>, a motivated Engineering graduate
         with hands-on experience in developing scalable web applications and data
         processing pipelines using <strong>Java</strong>, <strong>Spring Boot</strong>, and <strong>React.js</strong>.
         I have a strong foundation in system-level programming, object-oriented
@@ -22,8 +22,8 @@ function About() {
 
       <h3>Internship</h3>
       <p>
-        <strong>AI & Machine Learning Engineer — Rooman Technologies (Remote)</strong><br />
-        <em>Sep 2024 – Feb 2025</em>
+        <strong>Java full strack — Zidio Development (Remote)</strong><br />
+        <em>jul 2025 – sep 2025</em>
       </p>
       <ul>
         <li>
@@ -38,9 +38,8 @@ function About() {
 
       <h3>Education</h3>
       <p>
-        <strong>B.E. in Information Science and Engineering</strong><br />
-        Visvesvaraya Technological University, Belagavi (2021 – 2025)<br />
-        <em>CGPA: 8.03 / 10</em>
+        <strong>BTech  Computer Science and Engineering</strong><br />
+        Kalasalingam Acedamy of Research of Research and Education, Madurai (2021 – 2025)<br />
       </p>
     </section>
   );

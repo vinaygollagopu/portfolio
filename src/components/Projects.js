@@ -3,14 +3,14 @@ import React from "react";
 function Projects() {
   const projects = [
     {
-      title: "Restaurant Management Website",
-      tech: "HTML5, CSS3, Bootstrap, JavaScript, jQuery",
+      title: "Image Gallery",
+      tech: "React",
       desc: [
-        "Developed a responsive restaurant website with online ordering, food gallery, and customer testimonial features.",
-        "Implemented a mobile-friendly design using Bootstrap and interactive UI components like sliders and carousels.",
-        "Integrated menu display, order-now pages, and newsletter subscription for enhanced user engagement."
+        "Built an interactive gallery component to display images dynamically with smooth transitions and adaptive layouts for all screen sizes..",
+        "Utilized React hooks (useState, useEffect) and reusable components for cleaner, maintainable, and scalable UI design..",
+        "Used CSS/Tailwind (or your styling method) for hover effects, grid layout, and lightbox/modal preview for better visual interaction.."
       ],
-      link: "https://github.com/snpraveen/restaurant-management"
+      link: "https://github.com/vinaygollagopu/image-gallery"
     },
     {
       title: "Advanced E-Journal Insight Platform Using Elasticsearch",

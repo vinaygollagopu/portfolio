@@ -4,7 +4,7 @@ export default function Contact() {
   return (
     <section id="contact" className="section">
       <h2>Contact</h2>
-      <form className="contact-form" onSubmit={(e)=>e.preventDefault()}>
+      <form className="contact-form" onSubmit={(e)=>e.Vinay()}>
         <label>
           Name
           <input type="text" required />
